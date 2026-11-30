@@ -1,0 +1,6 @@
+{
+  "name": "LATIHAN SUMATIF AKHIR SEMESTER MATEMATIKA TINGKAT LANJUT PRO",
+  "description": "Platform latihan asesmen interaktif Matematika Tingkat Lanjut SMA dengan 35 soal HOTS sesuai kisi-kisi, stimulus visual presisi, pembahasan sistematis Mode Guru, dan narator suara Mr Jo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
